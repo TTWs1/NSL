@@ -1,4 +1,4 @@
-// Мобильное меню
+
 const menuBtn = document.getElementById('mobile-menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 
@@ -8,7 +8,6 @@ if (menuBtn && mobileMenu) {
     });
 }
 
-// Выбор товара и прокрутка к форме
 function selectProduct(productName) {
     const select = document.getElementById('productSelect');
     if (select) {
@@ -20,7 +19,7 @@ function selectProduct(productName) {
     }
 }
 
-// Обработка отправки формы
+
 const orderForm = document.getElementById('orderForm');
 if (orderForm) {
     orderForm.addEventListener('submit', function(e) {
@@ -42,7 +41,6 @@ if (orderForm) {
     });
 }
 
-// Анимация появления секций при скролле
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -54,7 +52,6 @@ const observer = new IntersectionObserver((entries) => {
     threshold: 0.1
 });
 
-// Применяем анимацию ко всем секциям
 document.querySelectorAll('section > div').forEach((el) => {
     el.classList.add('transition', 'duration-1000', 'opacity-0', 'translate-y-10');
     observer.observe(el);
