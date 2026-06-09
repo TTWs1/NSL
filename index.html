@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НЕШишкин Лес | Доставка артезианской воды на дом и в офис</title>
+    <meta name="description" content="Быстрая доставка чистой артезианской воды в бутылях 19л и 5л. Бесплатная доставка при первом заказе.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 smooth-scroll">
+
+    <header class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-bold text-blue-900">НЕШишкин Лес</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#products" class="hover:text-blue-600 transition">Каталог</a>
+                <a href="#benefits" class="hover:text-blue-600 transition">Преимущества</a>
+                <a href="#delivery" class="hover:text-blue-600 transition">Доставка</a>
+                <a href="#contacts" class="hover:text-blue-600 transition">Контакты</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:+79991234567" class="hidden lg:block font-bold text-blue-900">+7 (999) 123-45-67</a>
+                <a href="#order" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-full font-semibold transition shadow-lg shadow-blue-600/30">
+                    Заказать
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-slate-700">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-4 flex flex-col gap-4 shadow-lg">
+            <a href="#products" class="text-slate-700 font-medium">Каталог</a>
+            <a href="#benefits" class="text-slate-700 font-medium">Преимущества</a>
+            <a href="#delivery" class="text-slate-700 font-medium">Доставка</a>
+            <a href="tel:+79991234567" class="text-blue-600 font-bold">+7 (999) 123-45-67</a>
+        </div>
+    </header>
+
+    <!--ГЭ-->
+<section style="background: linear-gradient(rgba(0, 40, 80, 0.75), rgba(0, 20, 50, 0.85)), url('https://yaart-web-alice-images.s3.yandex.net/editing_result_39229bf8633911f1855a623a5ea2d20e:1'); background-size: cover; background-position: center; background-repeat: no-repeat;" class="h-screen min-h-[600px] flex items-center justify-center text-center text-white px-4 pt-16">
+    <div class="max-w-3xl transition duration-1000 opacity-100 translate-y-0">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Идеальная чистота <br>в каждой капле</h1>
+        <p class="text-lg md:text-xl mb-8 text-blue-100">Доставка натуральной артезианской воды на дом и в офис за 60 минут. Первая доставка — бесплатно!</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#order" class="bg-blue-500 hover:bg-blue-400 text-white text-lg px-8 py-4 rounded-full font-bold transition shadow-xl">Оформить заказ</a>
+            <a href="#products" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white text-lg px-8 py-4 rounded-full font-bold transition">Смотреть каталог</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Каталог-->
+    <section id="products" class="py-20 container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Наша продукция</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto">Мы предлагаем только сертифицированную воду высшей категории, добытую из экологически чистых артезианских скважин.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition p-6 border border-slate-100 flex flex-col">
+                <div class="h-48 bg-blue-50 rounded-xl mb-6 overflow-hidden">
+                    <img src="https://avatars.mds.yandex.net/get-sprav-products/1644120/2a0000019329b8395e78bde9f434e9c8be7d/M_height" alt="Вода артезианская 19 л" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Вода артезианская 19 л</h3>
+                <p class="text-slate-500 text-sm mb-4">Идеально для дома и офиса. Оборотная тара.</p>
+                <div class="mt-auto flex justify-between items-center">
+                    <span class="text-2xl font-bold text-blue-600">250 ₽</span>
+                    <button onclick="selectProduct('Вода 19 л')" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Заказать</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition p-6 border border-slate-100 flex flex-col relative overflow-hidden">
+                <div class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">ХИТ</div>
+                <div class="h-48 bg-blue-50 rounded-xl mb-6 overflow-hidden">
+                    <img src="https://ст-рой-дом.рф/wp-content/uploads/2024/09/aebdcfe2ec8511ed999b5e500cf6503e_79327cfb35da11ee9dcc5e500cf6503e.jpeg" alt="Вода питьевая 5 л" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Вода питьевая 5 л (2 шт)</h3>
+                <p class="text-slate-500 text-sm mb-4">Удобный формат для небольшой семьи или дачи.</p>
+                <div class="mt-auto flex justify-between items-center">
+                    <span class="text-2xl font-bold text-blue-600">180 ₽</span>
+                    <button onclick="selectProduct('Вода 5 л (2 шт)')" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Заказать</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition p-6 border border-slate-100 flex flex-col">
+                <div class="h-48 bg-blue-50 rounded-xl mb-6 overflow-hidden">
+                    <img src="https://www.waterbaikal.ru/image/cache/catalog/kuler/napolniye/ael/nijnyaya_zagruzka/lc-ael-809a-black/kuler-dlja-vody-lc-ael-809a-black-768x576.jpg" alt="Кулер для воды" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Кулер для воды (Аренда)</h3>
+                <p class="text-slate-500 text-sm mb-4">Напольный или настольный кулер. Обслуживание включено.</p>
+                <div class="mt-auto flex justify-between items-center">
+                    <span class="text-2xl font-bold text-blue-600">от 500 ₽/мес</span>
+                    <button onclick="selectProduct('Аренда кулера')" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Заказать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="benefits" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Почему выбирают нас</h2>
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <div class="w-16 h-16 bg-blue-800 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">⚡</div>
+                    <h3 class="text-xl font-bold mb-2">Доставка за 60 мин</h3>
+                    <p class="text-blue-200 text-sm">Привезем воду в день заказа или к точно назначенному времени.</p>
+                </div>
+                <div class="p-4">
+                    <div class="w-16 h-16 bg-blue-800 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🛡️</div>
+                    <h3 class="text-xl font-bold mb-2">Контроль качества</h3>
+                    <p class="text-blue-200 text-sm">Ежедневная лабораторная проверка каждой партии воды.</p>
+                </div>
+                <div class="p-4">
+                    <div class="w-16 h-16 bg-blue-800 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">♻️</div>
+                    <h3 class="text-xl font-bold mb-2">Экологичная тара</h3>
+                    <p class="text-blue-200 text-sm">Многоразовые бутыли проходят 7 степеней мойки и дезинфекции.</p>
+                </div>
+                <div class="p-4">
+                    <div class="w-16 h-16 bg-blue-800 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">🎁</div>
+                    <h3 class="text-xl font-bold mb-2">Бесплатная доставка</h3>
+                    <p class="text-blue-200 text-sm">При первом заказе от 2-х бутылей доставка за наш счет.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- УС Д-->
+    <section id="delivery" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Условия доставки</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Мы ценим ваше время, поэтому делаем доставку максимально быстрой, прозрачной и удобной.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center hover:-translate-y-1 transition duration-300">
+                    <div class="text-5xl mb-4">🚚</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Сроки доставки</h3>
+                    <p class="text-slate-600">Доставляем воду в день заказа. Удобные интервалы: с 8:00 до 22:00 с шагом в 2 часа. Вы сами выбираете время.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center hover:-translate-y-1 transition duration-300">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Стоимость</h3>
+                    <p class="text-slate-600"><strong>Бесплатная доставка</strong> при заказе от 2-х бутылей (19 л). При заказе 1 бутыли стоимость доставки составляет 150 ₽.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-center hover:-translate-y-1 transition duration-300">
+                    <div class="text-5xl mb-4">🏢</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Подъем на этаж</h3>
+                    <p class="text-slate-600">Бесплатный подъем воды при наличии грузового лифта. Если лифта нет или он не работает — 50 ₽ за каждый этаж.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма-->
+    <section id="order" class="py-20 container mx-auto px-4">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-1/2 bg-blue-600 p-10 text-white flex flex-col justify-center">
+                <h2 class="text-3xl font-bold mb-4">Оформите заказ прямо сейчас</h2>
+                <p class="mb-6 text-blue-100">Оставьте заявку, и наш менеджер перезвонит вам в течение 5 минут для подтверждения деталей доставки.</p>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center gap-2">✅ Оплата при получении (нал/карта)</li>
+                    <li class="flex items-center gap-2">✅ Подъем на этаж бесплатно</li>
+                    <li class="flex items-center gap-2">✅ Помощь в установке кулера</li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 p-10">
+                <form id="orderForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Ваше имя</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" placeholder="Иван Иванов">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Телефон</label>
+                        <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" placeholder="+7 (999) 000-00-00">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Адрес доставки</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" placeholder="ул. Примерная, д. 1, кв. 10">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Что хотите заказать?</label>
+                        <select id="productSelect" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition bg-white">
+                            <option value="Вода 19 л">Вода артезианская 19 л</option>
+                            <option value="Вода 5 л (2 шт)">Вода питьевая 5 л (2 шт)</option>
+                            <option value="Аренда кулера">Кулер для воды (Аренда)</option>
+                            <option value="Другое">Другое (укажу в комментарии)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-lg transition shadow-lg mt-2">
+                        Отправить заявку
+                    </button>
+                    <p class="text-xs text-slate-500 text-center mt-2">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts" class="bg-slate-900 text-slate-400 py-12">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" opacity="0.2"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6l4 2"></path></svg>
+                    <span class="text-xl font-bold text-white">НЕШишкин Лес</span>
+                </div>
+                <p class="text-sm">Доставка чистой и полезной воды для вашей семьи и бизнеса с 2015 года.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Навигация</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#products" class="hover:text-blue-400 transition">Каталог</a></li>
+                    <li><a href="#benefits" class="hover:text-blue-400 transition">О компании</a></li>
+                    <li><a href="#delivery" class="hover:text-blue-400 transition">Условия доставки</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Контакты</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>📞 +7 (133) 714-88-67</li>
+                    <li>✉️ info@neshishkin-les.fu</li>
+                    <li>📍 г. Москва, ул. Водная, д. 15</li>
+                    <li>🕒 Ежедневно с 8:00 до 22:00</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Мы в соцсетях</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition text-white">VK</a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition text-white">TG</a>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-12 pt-8 border-t border-slate-800 text-center text-sm">
+            <p>&copy; 2026 НЕШишкин Лес. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
